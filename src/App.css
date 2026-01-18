@@ -1,0 +1,74 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f8f9fa; 
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+.app-container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #2d3436;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.text-center { text-align: center; }
+.mt-2 { margin-top: 20px; }
+.mb-2 { margin-bottom: 20px; }
+
+@media (max-width: 768px) {
+  #root {
+    padding: 1rem;
+  }
+}
+
+.tab-navigation {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  border: 2px solid #007bff;
+  background-color: transparent;
+  color: #007bff;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.tab-btn.active {
+  background-color: #007bff;
+  color: white;
+}
+
+.tab-btn:hover {
+  background-color: #e7f3ff;
+}
+
+.tab-btn.active:hover {
+  background-color: #0056b3;
+}
+
+.divider {
+  width: 80%;
+  border: 0;
+  border-top: 1px solid #ddd;
+  margin: 20px 0;
+}
